@@ -1,6 +1,8 @@
 # Intro  
   
 Here you will find two different methods of uploading files to Azure Blob storage from a Windows machine. You can use either one. Choose the method that works best for you.  
+The first method is [AzCopy](https://github.com/SeanGreenbaum/PubDocs/wiki/Upload-to-Azure-Blob-Storage#AzCopy)  
+The second method is [Azure Storage Explorer](https://github.com/SeanGreenbaum/PubDocs/wiki/Upload-to-Azure-Blob-Storage#Azure-Storage-Explorer)
 
 ## AzCopy
 

@@ -4,4 +4,4 @@ I will use this Wiki to post various documents that I've written with the intent
 
 | Title | Link | 
 |:-------|:-------| 
-| Upload to Blob Storage | [Link](https://github.com/SeanGreenbaum/PubDocs/wiki/something) | 
+| Upload to Blob Storage | [Link](https://github.com/SeanGreenbaum/PubDocs/wiki/Upload-to-Azure-Blob-Storage) | 
